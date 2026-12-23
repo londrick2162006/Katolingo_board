@@ -1,0 +1,11 @@
+{
+  "name": "Katoolingo Seventh-day Adventist Church Board",
+  "short_name": "Katoolingo Board",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F2942",
+  "icons": [
+    { "src": "/sda-emblem.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
